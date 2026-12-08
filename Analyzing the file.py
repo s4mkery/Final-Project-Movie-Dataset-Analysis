@@ -166,7 +166,7 @@ def run_classifier(finance: pd.DataFrame) -> pd.DataFrame:
 
 def main() -> None:
     if not INPUT.exists():
-        raise FileNotFoundError(f"Put tmdb_5000_movies.csv here: {'tmdb_5000_movies.csv'}")
+        raise FileNotFoundError(f"Put tmdb_5000_movies.csv here: {INPUT}")
 
     sns.set_theme(style="whitegrid", context="talk")
     PROCESSED.mkdir(parents=True, exist_ok=True)
