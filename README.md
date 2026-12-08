@@ -2,7 +2,6 @@
 
 # TMDB 5000 Movie Dataset Analysis
 
-Starter workspace for the final project by Margaret Nunayon and Luis F. Llerena.
 
 ## Research questions
 
