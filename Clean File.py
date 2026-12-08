@@ -1,4 +1,4 @@
-"""Load the TMDB movies CSV, audit key fields, and prepare analysis columns."""
+"""Loading the TMDB movies CSV, audit key fields, and preparing analysis columns."""
 
 from __future__ import annotations
 
