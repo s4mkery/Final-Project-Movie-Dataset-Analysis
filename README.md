@@ -50,7 +50,7 @@ The script writes a cleaning audit to `data/processed/cleaning_audit.csv`, a pre
 
 ## Data handling
 
-Raw data is excluded from Git. The analysis records how many rows are missing or have zero budget/revenue before filtering. Financial analyses use records with positive budget and revenue; other analyses should retain available records where possible. The starter code parses genres as JSON and reports malformed or empty values.
+Raw data is excluded from Git. The analysis records how many rows are missing or have zero budget/revenue before filtering. Financial analyses use records with positive budget and revenue; other analyses should retain available records where possible. The code parses genres as JSON and reports malformed or empty values.
 
 ## Current status
 
