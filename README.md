@@ -37,6 +37,7 @@ Rows retained for budget/revenue analysis	3,229
 Rows with unparseable release date	1
 Rows with no parsed genres	28
 Movies with missing or zero budget and revenue values were removed from financial analyses to preserve data integrity.
+Movies retained after temporal filter(1980-2016): 3026 
 
 ## Methodology
 ### Data Preparation
