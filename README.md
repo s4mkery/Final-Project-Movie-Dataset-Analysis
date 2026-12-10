@@ -86,7 +86,7 @@ Animation
 Family
 Lowest median revenue-to-budget multiples included:
 
-# Western
+Western
 History
 Crime
 
@@ -111,10 +111,6 @@ Logistic Regression	59.8%
 The logistic regression model outperformed the baseline and demonstrated moderate predictive ability, suggesting that movie success is influenced by factors beyond those included in the dataset.
 
 ## Repository Structure
-data/raw/              Raw TMDB movie dataset
-data/processed/        Cleaned datasets and summary tables
-figures/               Generated visualizations
-presentation/          Final presentation materials
 clean_data.py          Data cleaning pipeline
 analyze.py             Statistical analysis and visualization code
 inflation_adjustment.py Inflation-adjusted financial analysis
