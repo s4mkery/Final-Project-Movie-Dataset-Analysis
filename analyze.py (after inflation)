@@ -248,9 +248,9 @@ def main() -> None:
         finance.dropna(subset=["release_year"])
         .groupby("release_year")
         .agg(
-            median_budget=("budget", "median"),
-            median_revenue=("revenue", "median"),
-            movie_count=("budget", "size"),
+            median_budget=("budget_adj_m", "median"),
+            median_revenue=("revenue_adj_m", "median"),
+            movie_count=("budget_adj_m", "size"),
         )
         .query("movie_count >= 10")
     )
