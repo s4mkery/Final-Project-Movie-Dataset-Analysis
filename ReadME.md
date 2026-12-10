@@ -5,14 +5,10 @@ This project analyzes the TMDB 5000 Movie Dataset to investigate factors associa
 
 ## Repository Structure
 
-### clean_data.py          
-Data cleaning pipeline
-### analyze.py            
-Statistical analysis and visualization code
-### inflation_adjustment.py 
-Inflation-adjusted financial analysis
-### requirements.txt       
-Project dependencies
+├── clean_data.py        Data cleaning pipeline
+└── analyze.py           Statistical analysis and visualizations
+└──requirements.txt         Project dependencies
+
 
 ## Research Questions
 Is a larger movie budget associated with higher revenue?
