@@ -1,4 +1,4 @@
-## TMDB 5000 Movie Dataset Analysis
+# TMDB 5000 Movie Dataset Analysis
 
 # Project Overview
 This project analyzes the TMDB 5000 Movie Dataset to investigate factors associated with movie success, audience engagement, and financial performance. The dataset contains information for 4,803 films, including budget, revenue, genres, popularity, release date, audience ratings, and vote counts.
