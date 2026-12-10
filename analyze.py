@@ -2,6 +2,7 @@
 
 from pathlib import Path
 
+import ast
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
@@ -174,6 +175,18 @@ def main() -> None:
     movies, finance, audit = prepare_movies(INPUT)
     audit.to_csv(PROCESSED / "cleaning_audit.csv", index=False)
     finance.to_csv(PROCESSED / "movies_clean.csv", index=False)
+
+    adjusted_path = PROCESSED / "movies_financial_adjusted.csv"
+    if not adjusted_path.exists():
+        raise FileNotFoundError(
+            f"Adjusted dataset not found at {adjusted_path}.\n"
+            "Run 'python -m src.inflation_adjustment' before running analyze."
+        )
+
+    finance = pd.read_csv(adjusted_path)
+    finance["genre_names"] = finance["genre_names"].apply(
+        lambda val: ast.literal_eval(val) if isinstance(val, str) else []
+    )
 
     print("Cleaning audit")
     print(audit.to_string(index=False))
