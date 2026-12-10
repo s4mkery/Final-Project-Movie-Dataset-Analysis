@@ -119,13 +119,13 @@ requirements.txt       Project dependencies
 ## Running the Project
 Install dependencies:
 
- # pip install -r requirements.txt
+ #### pip install -r requirements.txt
 Run data cleaning:
 
- # python clean_data.py
+ #### python clean_data.py
 Run analysis:
 
- # python analyze.py
+ #### python analyze.py
 Run inflation adjustment analysis:
 
 python inflation_adjustment.py
